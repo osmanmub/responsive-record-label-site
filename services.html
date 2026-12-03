@@ -1,54 +1,59 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Alafia – Artist Management, Label Services &amp; Publishing</title>
+  <title>Alafia – About</title>
   <link rel="icon" type="image/svg+xml" href="img/alafia-x-mark-black.svg" />
-  <meta name="description" content="Alafia connects artist management, creative support, label services, distribution and publishing for African artists, songwriters and producers." />
-  <meta property="og:title" content="Alafia – Artist Services">
-  <meta property="og:description" content="Artist management, creative support, label services, distribution and publishing—connected around the work.">
+  <meta name="description" content="How Alafia helps African artists make music for a global audience through management, label services, publishing and live events." />
+  <meta property="og:title" content="Alafia – About">
+  <meta property="og:description" content="How Alafia helps African artists make music for a global audience through management, label services, publishing and live events.">
   <meta property="og:image" content="img/rapid-fyah-cover.svg">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="canonical" href="https://alafia.me/services.html" />
-  <script>
-    tailwind.config = { theme: { extend: { fontFamily: { sans: ['Inter','system-ui','sans-serif'] } } } };
-  </script>
   <script src="https://cdn.tailwindcss.com?plugins=typography"></script>
   <script defer src="https://unpkg.com/feather-icons"></script>
+  <link rel="stylesheet" href="css/site.css?v=20261203-5">
+  <script defer src="js/main.js?v=20261203"></script>
 </head>
-<body class="pt-16 bg-white text-neutral-900 antialiased">
-  <header class="fixed top-0 left-0 z-50 w-full bg-white/90 backdrop-blur border-b border-neutral-200">
-    <div class="flex items-center h-16 px-6 lg:px-8">
-      <a href="index.html" class="mr-auto text-base font-semibold tracking-tight lowercase">Alafia</a>
-      <button id="navToggle" class="sm:hidden" aria-label="toggle menu"><i data-feather="menu"></i></button>
-      <ul id="menu" class="hidden absolute top-full inset-x-0 z-40 flex-col gap-4 p-6 text-base font-medium bg-white border-b border-neutral-200 sm:static sm:flex sm:flex-row sm:gap-8 sm:p-0 sm:border-0 sm:bg-transparent sm:text-sm">
-        <li><a href="roster.html" class="hover:underline">Roster</a></li>
-        <li><a href="alumni.html" class="hover:underline">Alumni</a></li>
-        <li><a href="services.html" class="hover:underline">Services</a></li>
-        <li><a href="playlists.html" class="hover:underline">Playlists</a></li>
-        <li><a href="projects.html" class="hover:underline">Projects</a></li>
-        <li><a href="blog.html" class="hover:underline">Blog</a></li>
-      </ul>
+<body class="site-page legacy-page">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="frame site-header-inner">
+      <a class="brand" href="index.html" aria-label="Alafia home">
+        <img src="img/alafia-x-mark-black.svg" alt="" width="27" height="27">
+        <span>alafia</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" hidden>Menu</button>
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="roster.html">Artists</a></li>
+          <li><a href="projects.html">Music</a></li>
+          <li><a href="events.html">Live</a></li>
+          <li><a href="services.html" aria-current="page">About</a></li>
+        </ul>
+      </nav>
     </div>
   </header>
 
-  <main>
+  <main id="main">
     <section class="border-b border-neutral-200 px-6 py-20 sm:py-28 lg:px-8">
       <div class="mx-auto max-w-6xl">
-        <p class="text-xs font-medium uppercase tracking-widest text-neutral-500">What we do</p>
-        <h1 class="mt-5 max-w-4xl text-5xl font-semibold tracking-tight sm:text-6xl">Artist services, connected.</h1>
+        <h1 class="mt-5 max-w-4xl text-5xl font-semibold tracking-tight sm:text-6xl">About Alafia</h1>
         <p class="mt-7 max-w-2xl text-lg leading-8 text-neutral-700">
-          Alafia brings discovery, creative support, management, marketing, distribution and publishing into one connected team—built around the work an artist needs at each stage.
+          Alafia brings management, creative support, marketing, distribution, publishing and live events together to help African artists reach a global audience and build a business around their music.
         </p>
+        <nav class="link-list page-links" aria-label="On this page">
+          <a class="text-link" href="#artist-services">Artist services</a>
+          <a class="text-link" href="#journal">Journal</a>
+        </nav>
       </div>
     </section>
 
-    <section class="mx-auto max-w-6xl px-6 py-20 lg:px-8">
+    <section class="mx-auto max-w-6xl px-6 py-20 lg:px-8" id="artist-services" aria-label="Artist services">
       <div class="grid gap-16">
         <article class="grid gap-8 border-b border-neutral-200 pb-16 lg:grid-cols-[minmax(0,.8fr)_minmax(0,1.2fr)]">
           <div>
-            <p class="text-xs font-medium uppercase tracking-widest text-neutral-500">01</p>
             <h2 class="mt-4 text-3xl font-semibold tracking-tight">Management &amp; Representation</h2>
           </div>
           <div>
@@ -64,7 +69,6 @@
 
         <article class="grid gap-8 border-b border-neutral-200 pb-16 lg:grid-cols-[minmax(0,.8fr)_minmax(0,1.2fr)]">
           <div>
-            <p class="text-xs font-medium uppercase tracking-widest text-neutral-500">02</p>
             <h2 class="mt-4 text-3xl font-semibold tracking-tight">Label &amp; Artist Services</h2>
           </div>
           <div>
@@ -78,9 +82,8 @@
           </div>
         </article>
 
-        <article class="grid gap-8 lg:grid-cols-[minmax(0,.8fr)_minmax(0,1.2fr)]">
+        <article class="grid gap-8 border-b border-neutral-200 pb-16 lg:grid-cols-[minmax(0,.8fr)_minmax(0,1.2fr)]">
           <div>
-            <p class="text-xs font-medium uppercase tracking-widest text-neutral-500">03</p>
             <h2 class="mt-4 text-3xl font-semibold tracking-tight">Publishing &amp; Rights</h2>
           </div>
           <div>
@@ -91,6 +94,14 @@
               <li><span class="block font-medium text-neutral-900">Rights &amp; royalty oversight</span>Helping coordinate rights management and royalty collection.</li>
               <li><span class="block font-medium text-neutral-900">Sync &amp; commercial opportunities</span>Positioning compositions for relevant placements and partnerships.</li>
             </ul>
+          </div>
+        </article>
+
+        <article class="grid gap-8 lg:grid-cols-[minmax(0,.8fr)_minmax(0,1.2fr)]">
+          <h2 class="mt-4 text-3xl font-semibold tracking-tight">Live Events</h2>
+          <div>
+            <p class="text-lg leading-8 text-neutral-700">Showcases give artists a place to try out new music, meet fans and build an audience in person. We see live performance as part of how artists grow alongside their releases.</p>
+            <a class="text-link mt-4" href="events.html">Explore Alafia Live</a>
           </div>
         </article>
       </div>
@@ -105,23 +116,63 @@
         <ol class="grid gap-5 text-sm leading-6 text-neutral-300 sm:grid-cols-2">
           <li><span class="block font-medium text-white">Listen</span>We begin with the artist, the work and the opportunity in front of them.</li>
           <li><span class="block font-medium text-white">Build a strategy</span>We define a focused path instead of applying a fixed formula.</li>
-          <li><span class="block font-medium text-white">Assemble the service mix</span>Management, creative, marketing, distribution and publishing come together where useful.</li>
+          <li><span class="block font-medium text-white">Assemble the service mix</span>Management, creative, marketing, distribution, publishing and live events come together around the artist’s goals.</li>
           <li><span class="block font-medium text-white">Deliver and learn</span>We bring the plan to life, then use what each release teaches us to inform the next one.</li>
         </ol>
       </div>
     </section>
 
-    <section class="mx-auto max-w-6xl px-6 py-20 text-center lg:px-8">
-      <h2 class="text-3xl font-semibold tracking-tight">See the work in motion.</h2>
-      <p class="mx-auto mt-4 max-w-xl text-neutral-600">Explore the artists and projects that make up the Alafia story.</p>
-      <div class="mt-8 flex flex-wrap justify-center gap-x-7 gap-y-4 text-sm font-medium">
-        <a href="roster.html" class="hover:underline">Meet the roster <span aria-hidden="true">↗</span></a>
-        <a href="projects.html" class="hover:underline">Explore projects <span aria-hidden="true">↗</span></a>
+    <section class="frame section" id="journal" aria-labelledby="journal-title">
+      <div class="section-heading">
+        <h2 class="section-title" id="journal-title">Journal</h2>
+      </div>
+      <div class="journal-list">
+        <article class="journal-entry">
+          <p class="label">20 Jun 2025</p>
+          <div>
+            <h3><a href="blog-post6.html">Gospel Artists With A Popstar Calling</a></h3>
+            <p>Your Fave reflects on Black Sherif's music and the spirituality driving young artists.</p>
+          </div>
+        </article>
+        <article class="journal-entry">
+          <p class="label">20 Jan 2025</p>
+          <div>
+            <h3><a href="blog-post5.html">From Consulting to the Alafia</a></h3>
+            <p>Temitope shares his journey from spreadsheets to launching a record label and invites industry collaborators.</p>
+          </div>
+        </article>
+        <article class="journal-entry">
+          <p class="label">15 Dec 2024</p>
+          <div>
+            <h3><a href="blog-post4.html">Introducing Rydm &amp; Alafia: My First Jam Session</a></h3>
+            <p>Temitope traces the collective's origins, from first jam sessions to welcoming Rydm Jay.</p>
+          </div>
+        </article>
       </div>
     </section>
   </main>
 
-  <footer class="border-t border-neutral-200 py-10 text-center text-sm text-neutral-500">© 2026 Alafia</footer>
-  <script src="js/main.js?v=20260714-10"></script>
+  <footer class="site-footer">
+    <div class="frame">
+      <div class="footer-main">
+        <div>
+          <a class="brand footer-brand" href="index.html" aria-label="Alafia home">
+            <img src="img/alafia-x-mark-white.svg" alt="" width="32" height="32" loading="lazy">
+            <span>alafia</span>
+          </a>
+          <p>Building lasting careers for African artists, songwriters and producers.</p>
+        </div>
+        <nav aria-label="Footer navigation">
+          <ul class="footer-links">
+            <li><a href="roster.html">Artists</a></li>
+            <li><a href="projects.html">Music</a></li>
+            <li><a href="events.html">Live</a></li>
+            <li><a href="services.html">About</a></li>
+          </ul>
+        </nav>
+      </div>
+      <p class="footer-meta">© 2026 Alafia</p>
+    </div>
+  </footer>
 </body>
 </html>

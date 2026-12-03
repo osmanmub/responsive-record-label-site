@@ -1,186 +1,210 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Alafia – The Full Suite Behind Breakthrough Artists</title>
+  <title>Alafia – Global Music Careers for African Artists</title>
   <meta name="description"
-        content="Alafia provides the full suite of artist services—from discovery and creative support to marketing and distribution—built to help breakthrough artists grow." />
-  <meta property="og:title" content="Alafia – The Full Suite Behind Breakthrough Artists">
-  <meta property="og:description" content="Alafia provides the full suite of artist services—from discovery and creative support to marketing and distribution—built to help breakthrough artists grow.">
+        content="Alafia helps African artists make music for a global audience through artist management, label services, publishing and live events." />
+  <meta property="og:title" content="Alafia – Global Music Careers for African Artists">
+  <meta property="og:description" content="Alafia helps African artists make music for a global audience through artist management, label services, publishing and live events.">
   <meta property="og:image" content="img/Announcement.png">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="canonical" href="https://alafia.me/" />
   <link rel="icon" type="image/svg+xml" href="img/alafia-x-mark-black.svg" />
-
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: { fontFamily: { sans: ['Inter','system-ui','sans-serif'] } }
-      }
-    };
-  </script>
-  <!-- Tailwind 3 CDN -->
-  <script src="https://cdn.tailwindcss.com?plugins=typography"></script>
-  <!-- Feather icons -->
-  <script defer src="https://unpkg.com/feather-icons"></script>
+  <link rel="preload" href="fonts/aspekta-variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/site.css?v=20261203-5">
+  <script defer src="js/main.js?v=20261203"></script>
 </head>
-
-<body class="pt-16 bg-white text-neutral-900 antialiased">
-
-  <!-- Header -->
-  <header class="fixed top-0 left-0 z-50 w-full bg-white/90 backdrop-blur border-b border-neutral-200">
-    <div class="flex items-center h-16 px-6 lg:px-8">
-      <a href="index.html" class="mr-auto text-base font-semibold tracking-tight lowercase">Alafia</a>
-      <button id="navToggle" class="sm:hidden" aria-label="toggle menu"><i data-feather="menu"></i></button>
-      <ul id="menu" class="hidden absolute top-full inset-x-0 z-40 flex-col gap-4 p-6 text-base font-medium bg-white border-b border-neutral-200 sm:static sm:flex sm:flex-row sm:gap-8 sm:p-0 sm:border-0 sm:bg-transparent sm:text-sm">
-        <li><a href="roster.html"    class="hover:underline">Roster</a></li>
-        <li><a href="alumni.html" class="hover:underline">Alumni</a></li>
-        <li><a href="services.html" class="hover:underline">Services</a></li>
-        <li><a href="playlists.html" class="hover:underline">Playlists</a></li>
-        <li><a href="projects.html"    class="hover:underline">Projects</a></li>
-        <li><a href="blog.html"      class="hover:underline">Blog</a></li>
-      </ul>
+<body class="site-page home-page">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="frame site-header-inner">
+      <a class="brand" href="index.html" aria-label="Alafia home">
+        <img src="img/alafia-x-mark-black.svg" alt="" width="27" height="27">
+        <span>alafia</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" hidden>Menu</button>
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="roster.html">Artists</a></li>
+          <li><a href="projects.html">Music</a></li>
+          <li><a href="events.html">Live</a></li>
+          <li><a href="services.html">About</a></li>
+        </ul>
+      </nav>
     </div>
   </header>
 
-  <!-- Hero -->
-  <section class="relative isolate overflow-hidden min-h-screen text-white">
-    <div class="absolute inset-0 -z-10 bg-black"></div>
-
-    <div class="max-w-5xl mx-auto px-6 lg:px-8 pt-52 pb-60 text-center">
-      <h1 class="text-4xl sm:text-7xl font-semibold tracking-tight leading-tight" style="color: #f2f0eb !important; text-shadow: 0 4px 28px rgba(0, 0, 0, .72);">
-        The full suite behind<br>
-        <span>Africa's next breakthrough artists.</span>
-      </h1>
-      <p class="mt-8 text-lg leading-8 text-white">
-        Built around artists from day one.
-        <span class="block text-xl sm:text-2xl mt-2">From discovery and creative support
-        to marketing, distribution and beyond, Alafia brings the people, strategy and
-        services artists need to break through.</span>
-      </p>
-    </div>
-  </section>
-
-  <!-- Mission -->
-  <section class="py-24">
-    <div class="max-w-4xl mx-auto px-6 lg:px-8 text-center">
-      <h2 class="text-2xl font-semibold mb-6">Built for the long run</h2>
-      <p class="text-lg leading-8 text-neutral-700 mb-8">
-        Great music needs more than a moment. It needs a team, a plan and the right
-        opportunities to become a career that lasts.
-      </p>
-      <p class="text-base leading-7 text-neutral-600">
-        Alafia connects creative talent with the strategic guidance, industry access and
-        commercial infrastructure needed to grow from local momentum into a sustainable global career.
-      </p>
-    </div>
-  </section>
-
-  <div class="h-px bg-neutral-200 mb-24"></div>
-
-  <!-- Gallery -->
-  <section class="max-w-7xl mx-auto px-6 lg:px-8 pb-32 grid gap-24 lg:grid-cols-2">
-    <article>
-      <h2 class="text-xl font-semibold mb-4">Latest release</h2>
-      <a href="https://lnk.to/RAPIDFYAH" target="_blank" rel="noopener noreferrer" class="group block">
-        <img src="img/rapid-fyah-cover.svg" alt="Original Koffee and Skillibeng — RAPID FYAH cover art" class="w-full aspect-square object-cover border border-neutral-200">
-      </a>
-      <div class="mt-6">
-        <p class="text-sm text-neutral-600 mb-2">Original Koffee &amp; Skillibeng</p>
-        <h3 class="text-2xl font-semibold">RAPID FYAH</h3>
-        <p class="mt-2 text-sm text-neutral-600">Produced by EJ Fya</p>
-        <a href="https://lnk.to/RAPIDFYAH" target="_blank" rel="noopener noreferrer" class="inline-flex items-center mt-5 text-sm font-medium hover:underline">
-          Stream across platforms <i data-feather="arrow-up-right" class="w-4 h-4 ml-2"></i>
-        </a>
-      </div>
-    </article>
-
-    <article>
-      <h2 class="text-xl font-semibold mb-4">Selected projects</h2>
-      <a href="projects.html" class="group flex aspect-square flex-col justify-between border border-neutral-200 bg-neutral-900 p-8 text-white">
-        <span class="text-xs font-medium uppercase tracking-widest text-white/60">Songs we have helped bring to life</span>
-        <span class="text-3xl font-semibold tracking-tight text-white">Explore our work across music.</span>
-        <span class="inline-flex items-center text-sm font-medium">View projects <i data-feather="arrow-up-right" class="ml-2 h-4 w-4"></i></span>
-      </a>
-    </article>
-  </section>
-
-  <!-- Services -->
-  <section class="bg-neutral-50 py-24">
-    <div class="max-w-6xl mx-auto px-6 lg:px-8">
-      <h2 class="text-2xl font-semibold mb-4 text-center">The Alafia Ecosystem</h2>
-      <p class="text-center text-neutral-600 mb-12 max-w-2xl mx-auto">
-        Three integrated divisions working together to maximize your creative and commercial potential
-      </p>
-      <div class="grid gap-12 md:grid-cols-3">
-        <div>
-            <h3 class="font-medium mb-3">Management &amp; Representation</h3>
-            <p class="text-sm text-neutral-700 leading-relaxed">
-            Direct oversight of your career trajectory, from contract negotiation 
-            and brand partnerships to strategic collaborations that amplify every revenue stream.
-            </p>
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="frame hero-grid">
+        <div class="hero-content">
+          <h1 id="hero-title">We help African&nbsp;artists build global careers.</h1>
+          <p class="hero-services">Artist management, label services, publishing and live&nbsp;events.</p>
+          <a class="button button-accent" href="#roster">Meet the roster</a>
         </div>
-        <div>
-            <h3 class="font-medium mb-3">Label &amp; Artist Services</h3>
-            <p class="text-sm text-neutral-700 leading-relaxed">
-            Full-scale A&R, marketing campaigns, and distribution strategies, plus 
-            modular services tailored to your specific needs—from studio booking to event planning.
-            </p>
-        </div>
-        <div>
-            <h3 class="font-medium mb-3">Publishing</h3>
-            <p class="text-sm text-neutral-700 leading-relaxed">
-            Co-ownership and strategic management of your compositions, maximizing 
-            sync licensing opportunities and royalty collection to build long-term wealth.
-            </p>
+        <div class="hero-portraits">
+          <a class="hero-portrait hero-portrait-trill" href="roster.html#trill-xoe">
+            <img src="img/trill-xoe-portrait.jpg" alt="" width="1080" height="1440" fetchpriority="high">
+            <span>Trill XOE</span>
+          </a>
+          <a class="hero-portrait hero-portrait-ej" href="roster.html#ej-fya">
+            <img src="img/ej-fya-portrait.jpg" alt="" width="1421" height="1440">
+            <span>EJ Fya</span>
+          </a>
         </div>
       </div>
-      <div class="mt-12 text-center">
-        <a href="services.html" class="inline-flex items-center text-sm font-medium hover:underline">
-          Explore our services <i data-feather="arrow-up-right" class="w-4 h-4 ml-2"></i>
-        </a>
+    </section>
+
+    <section class="frame section intro" aria-labelledby="intro-title">
+      <h2 class="section-title" id="intro-title">Make music. Build a business.</h2>
+      <div>
+        <p class="lead">We work with artists, songwriters and producers to make and release music for a global audience. We help them build a business around their work by growing their fan base, taking the music onstage and managing their rights.</p>
+        <a class="text-link" href="services.html#artist-services">Explore our services</a>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Current roster -->
-  <section class="border-t border-neutral-200 py-20">
-    <div class="max-w-3xl mx-auto px-6 lg:px-8 text-center">
-      <p class="text-xs font-medium uppercase tracking-widest text-neutral-500 mb-4">Current roster</p>
-      <h2 class="text-3xl font-semibold tracking-tight">Artists building their next chapter.</h2>
-      <p class="mt-5 text-lg leading-8 text-neutral-600">
-        Alafia currently represents <a href="roster.html" class="font-medium text-neutral-900 underline decoration-neutral-300 underline-offset-4 hover:decoration-neutral-900">Trill XOE</a>
-        and <a href="roster.html" class="font-medium text-neutral-900 underline decoration-neutral-300 underline-offset-4 hover:decoration-neutral-900">EJ Fya</a>,
-        supporting their work through management, label services and publishing.
-      </p>
-      <a href="roster.html" class="inline-flex items-center mt-8 text-sm font-medium hover:underline">
-        Meet the roster <i data-feather="arrow-up-right" class="w-4 h-4 ml-2"></i>
-      </a>
-    </div>
-  </section>
+    <section class="frame section section-rule" aria-labelledby="projects-title">
+      <div class="section-heading">
+        <h2 class="section-title" id="projects-title">Selected work</h2>
+        <a class="text-link" href="projects.html#selected-work">View all projects</a>
+      </div>
+      <article class="release">
+        <img class="release-cover" src="img/rapid-fyah-cover.svg" alt="Original Koffee and Skillibeng — RAPID FYAH cover art" width="600" height="600" loading="lazy">
+        <div class="release-content">
+          <p class="label">Featured release</p>
+          <h3 class="release-title">RAPID FYAH</h3>
+          <p class="release-artist">Original Koffee &amp; Skillibeng</p>
+          <p class="release-credit">Produced by <a href="roster.html#ej-fya">EJ Fya</a></p>
+          <a class="button button-dark" href="https://lnk.to/RAPIDFYAH" target="_blank" rel="noopener noreferrer">Stream across platforms</a>
+        </div>
+      </article>
+    </section>
 
-  <!-- Newsletter -->
-  <section class="bg-neutral-50 py-24">
-    <div class="max-w-xl mx-auto px-6 lg:px-8 text-center">
-      <h2 class="text-2xl font-semibold mb-6">Stay Connected</h2>
-      <p class="text-neutral-600 mb-8">Get the latest on our artists, industry insights &amp; partnership opportunities.</p>
-      <form action="https://docs.google.com/forms/d/e/1FAIpQLSemZA5061adDti8evEUVQZ8pUI6f3ViBvymhroLj8QNNKqj8Q/formResponse" method="POST" class="flex flex-col sm:flex-row gap-4 justify-center">
-        <input type="email" name="entry.392150511" placeholder="you@example.com"
-               class="flex-1 border border-neutral-300 rounded-md px-4 py-3 placeholder-neutral-400 focus:outline-none focus:ring-2 focus:ring-neutral-900" />
-        <button type="submit"
-                class="sm:w-auto inline-flex justify-center items-center px-6 py-3 rounded-md bg-neutral-900 text-white text-sm font-medium hover:bg-neutral-700 transition">
-          subscribe
-        </button>
+    <section class="listen-section" aria-labelledby="listen-title">
+      <div class="frame section">
+        <div class="section-heading">
+          <h2 class="section-title" id="listen-title">Playlists</h2>
+          <a class="text-link" href="projects.html#playlists">Browse all playlists</a>
+        </div>
+        <div class="listen-grid">
+          <article class="listen-feature">
+            <img src="img/alafia-x-mark-black.svg" width="92" height="92" loading="lazy" alt="">
+            <div>
+              <p class="label">Featured playlist</p>
+              <h3><a href="projects.html#songs-during-alafias-regime">Songs During Alafia’s Regime</a></h3>
+              <div class="link-list">
+                <a class="text-link" href="https://open.spotify.com/playlist/6xhAWwMGzB9z0goO5GKKcF" target="_blank" rel="noopener noreferrer">Spotify</a>
+                <a class="text-link" href="https://music.apple.com/ng/playlist/songs-during-alafias-regime/pl.u-zPyLLEvCZyXpmey" target="_blank" rel="noopener noreferrer">Apple Music</a>
+              </div>
+            </div>
+          </article>
+          <ul class="listen-index">
+            <li><a href="projects.html#ginger"><span>Ginger</span><span class="playlist-platforms">Spotify · Apple Music</span></a></li>
+            <li><a href="projects.html#i-know-you-missed-me"><span>I Know You Missed Me</span><span class="playlist-platforms">Spotify · Apple Music</span></a></li>
+            <li><a href="projects.html#lava-latte"><span>Lava Latte</span><span class="playlist-platforms">Spotify · Apple Music</span></a></li>
+            <li><a href="projects.html#afro-adura"><span>Afro-Adura</span><span class="playlist-platforms">Spotify</span></a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="frame section" id="roster" aria-labelledby="roster-title">
+      <div class="section-heading">
+        <h2 class="section-title" id="roster-title">On the roster</h2>
+        <a class="text-link" href="roster.html">View roster</a>
+      </div>
+      <div class="disclosure-list">
+        <details class="disclosure artist-entry" id="trill-xoe">
+          <summary class="disclosure-summary">
+            <span class="disclosure-title">Trill XOE</span>
+            <span class="disclosure-meta">Nigeria · Alté, Afrobeats, Rap</span>
+            <span class="disclosure-icon" aria-hidden="true"></span>
+          </summary>
+          <div class="artist-content">
+            <img src="img/trill-xoe-portrait.jpg" alt="Trill XOE" loading="lazy" width="360" height="360">
+            <div>
+              <p>Nigerian producer Trill XOE works across Alté, Afrobeats and rap. His credits include “Declan Rice,” the song used in Arsenal’s announcement of the player, and his own project <em>Damage Control 2</em>.</p>
+              <div class="link-list">
+                <a class="text-link" href="https://open.spotify.com/playlist/0jKPZzNN099ktJsGsFvyQk" target="_blank" rel="noopener noreferrer">Spotify</a>
+                <a class="text-link" href="https://www.instagram.com/trillxoe_/" target="_blank" rel="noopener noreferrer">Instagram</a>
+                <a class="text-link" href="https://x.com/TrillXoe" target="_blank" rel="noopener noreferrer">X</a>
+              </div>
+            </div>
+          </div>
+        </details>
+        <details class="disclosure artist-entry" id="ej-fya">
+          <summary class="disclosure-summary">
+            <span class="disclosure-title">EJ Fya</span>
+            <span class="disclosure-meta">Nigeria · Afrobeats, Afroswing, Alté</span>
+            <span class="disclosure-icon" aria-hidden="true"></span>
+          </summary>
+          <div class="artist-content">
+            <img src="img/ej-fya-portrait.jpg" alt="EJ Fya" loading="lazy" width="360" height="360">
+            <div>
+              <p>EJ Fya is a Nigerian producer working across Afrobeats, Afroswing and Alté. He produced “RAPID FYAH” for Original Koffee and Skillibeng.</p>
+              <div class="link-list">
+                <a class="text-link" href="https://lnk.to/RAPIDFYAH" target="_blank" rel="noopener noreferrer">Stream RAPID FYAH</a>
+                <a class="text-link" href="https://www.instagram.com/ej_fya/" target="_blank" rel="noopener noreferrer">Instagram</a>
+                <a class="text-link" href="https://www.youtube.com/channel/UCKCBk2sBn6mdGazExD8QZfQ/about" target="_blank" rel="noopener noreferrer">YouTube</a>
+              </div>
+            </div>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <section class="frame section section-rule" aria-labelledby="live-title">
+      <div class="section-heading">
+        <h2 class="section-title" id="live-title">Live events</h2>
+      </div>
+      <article class="live-feature">
+        <img class="live-artwork" src="img/Sounds.png" alt="Sounds from the City showcase artwork" width="1080" height="1350" loading="lazy">
+        <div class="live-content">
+          <h3 class="live-title">Sounds from the City</h3>
+          <p>Our showcase concept gives African artists a stage to introduce new music, perform for fans and connect with new audiences in person.</p>
+          <a class="button button-accent" href="events.html">Explore Alafia Live</a>
+        </div>
+      </article>
+    </section>
+
+    <section class="frame section section-rule signup" id="signup" aria-labelledby="signup-title">
+      <div>
+        <h2 class="section-title" id="signup-title">Stay connected.</h2>
+        <p>Get updates on our artists, live events, industry insights and partnership opportunities.</p>
+      </div>
+      <form action="https://docs.google.com/forms/d/e/1FAIpQLSemZA5061adDti8evEUVQZ8pUI6f3ViBvymhroLj8QNNKqj8Q/formResponse" method="POST">
+        <label class="label" for="newsletter-email">Email address</label>
+        <div class="signup-fields">
+          <input id="newsletter-email" type="email" name="entry.392150511" placeholder="you@example.com" autocomplete="email" required>
+          <button class="button button-dark" type="submit">Subscribe</button>
+        </div>
       </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="frame">
+      <div class="footer-main">
+        <div>
+          <a class="brand footer-brand" href="index.html" aria-label="Alafia home">
+            <img src="img/alafia-x-mark-white.svg" alt="" width="32" height="32" loading="lazy">
+            <span>alafia</span>
+          </a>
+          <p>Building lasting careers for African artists, songwriters and producers.</p>
+        </div>
+        <nav aria-label="Footer navigation">
+          <ul class="footer-links">
+            <li><a href="roster.html">Artists</a></li>
+            <li><a href="projects.html">Music</a></li>
+            <li><a href="events.html">Live</a></li>
+            <li><a href="services.html">About</a></li>
+          </ul>
+        </nav>
+      </div>
+      <p class="footer-meta">© 2026 Alafia</p>
     </div>
-  </section>
-
-  <!-- Footer -->
-  <footer class="border-t border-neutral-200 py-10 text-center text-sm text-neutral-500">
-    © 2026 Alafia
   </footer>
-
-  <script src="js/main.js?v=20260714-10"></script>
 </body>
 </html>

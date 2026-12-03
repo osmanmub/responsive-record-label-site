@@ -1,80 +1,152 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Alafia – Current Roster</title>
+  <title>Alafia – Artists</title>
   <link rel="icon" type="image/svg+xml" href="img/alafia-x-mark-black.svg" />
 
   <meta name="description"
-        content="Meet the current Alafia artists shaping the future of African music." />
-  <meta property="og:title" content="Alafia – Current Roster">
-  <meta property="og:description" content="Meet the current Alafia artists shaping the future of African music.">
+        content="Meet the artists and producers Alafia represents and the alumni who have been part of its story." />
+  <meta property="og:title" content="Alafia – Artists">
+  <meta property="og:description" content="Meet the artists and producers Alafia represents and the alumni who have been part of its story.">
   <meta property="og:image" content="img/Trill-XOE.png">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="canonical" href="https://alafia.me/roster.html" />
-
-  <script>
-    tailwind.config = { theme: { extend: { fontFamily: { sans: ['Inter','system-ui','sans-serif'] } } } };
-  </script>
-<script src="https://cdn.tailwindcss.com?plugins=typography"></script>
-  <script defer src="https://unpkg.com/feather-icons"></script>
+  <link rel="stylesheet" href="css/site.css?v=20261203-5">
+  <script defer src="js/main.js?v=20261203"></script>
 </head>
-
-<body class="pt-16 bg-white text-neutral-900 antialiased">
-  <header class="fixed top-0 left-0 z-50 w-full bg-white/90 backdrop-blur border-b border-neutral-200">
-    <div class="flex items-center h-16 px-6 lg:px-8">
-      <a href="index.html" class="mr-auto text-base font-semibold tracking-tight lowercase">Alafia</a>
-      <button id="navToggle" class="sm:hidden" aria-label="toggle menu"><i data-feather="menu"></i></button>
-      <ul id="menu" class="hidden absolute top-full inset-x-0 z-40 flex-col gap-4 p-6 text-base font-medium bg-white border-b border-neutral-200 sm:static sm:flex sm:flex-row sm:gap-8 sm:p-0 sm:border-0 sm:bg-transparent sm:text-sm">
-        <li><a href="roster.html"    class="hover:underline">Roster</a></li>
-        <li><a href="alumni.html" class="hover:underline">Alumni</a></li>
-        <li><a href="services.html" class="hover:underline">Services</a></li>
-        <li><a href="playlists.html" class="hover:underline">Playlists</a></li>
-        <li><a href="projects.html"    class="hover:underline">Projects</a></li>
-        <li><a href="blog.html"      class="hover:underline">Blog</a></li>
-      </ul>
+<body class="site-page">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="frame site-header-inner">
+      <a class="brand" href="index.html" aria-label="Alafia home">
+        <img src="img/alafia-x-mark-black.svg" alt="" width="27" height="27">
+        <span>alafia</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" hidden>Menu</button>
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="roster.html" aria-current="page">Artists</a></li>
+          <li><a href="projects.html">Music</a></li>
+          <li><a href="events.html">Live</a></li>
+          <li><a href="services.html">About</a></li>
+        </ul>
+      </nav>
     </div>
   </header>
 
-  <main class="max-w-6xl mx-auto px-6 lg:px-8 pt-24 pb-32">
-    <h1 class="text-3xl font-semibold mb-4">Current Roster</h1>
-    <p class="mb-12 text-neutral-700">
-      Hand‑picked innovators shaping the next wave of African music.
-    </p>
-
-      <div class="grid gap-12 sm:grid-cols-2 lg:grid-cols-4">
-      <!-- Trill XOE -->
-      <div class="flex flex-col gap-4">
-        <img src="img/Trill-XOE.png" alt="Trill XOE" class="aspect-square object-cover border border-neutral-200">
-        <span class="font-medium">Trill XOE</span>
-        <span class="text-sm text-neutral-600">Nigeria - Alte, Afrobeats, Rap</span>
-        <div class="flex gap-4 mt-2 text-neutral-500">
-          <a href="https://open.spotify.com/playlist/0jKPZzNN099ktJsGsFvyQk" aria-label="Spotify"><i data-feather="music"></i></a>
-          <a href="https://www.instagram.com/trillxoe_/" aria-label="Instagram"><i data-feather="instagram"></i></a>
-          <a href="https://x.com/TrillXoe" aria-label="X"><i data-feather="twitter"></i></a>
-        </div>
-      </div>
-
-      <!-- EJ Fya -->
-      <div class="flex flex-col gap-4">
-        <img src="img/EJ-FYA.png" alt="EJ Fya" class="aspect-square object-cover border border-neutral-200">
-        <span class="font-medium">EJ Fya</span>
-        <span class="text-sm text-neutral-600">Nigeria - Afrobeats, Afroswing, Alte</span>
-        <div class="flex gap-4 mt-2 text-neutral-500">
-          <a href="#" aria-label="Spotify"><i data-feather="music"></i></a>
-          <a href="https://www.instagram.com/ej_fya/" aria-label="Instagram"><i data-feather="instagram"></i></a>
-          <a href="https://www.youtube.com/channel/UCKCBk2sBn6mdGazExD8QZfQ/about" aria-label="X"><i data-feather="twitter"></i></a>
-        </div>
-      </div>
-
+  <main class="frame" id="main">
+    <div class="section page-intro">
+      <h1 class="page-title">Artists</h1>
+      <p class="lead">Meet the artists and producers Alafia represents.</p>
+      <nav class="link-list page-links" aria-label="On this page">
+        <a class="text-link" href="#current-roster">Current roster</a>
+        <a class="text-link" href="#alumni">Alumni</a>
+      </nav>
     </div>
+    <section class="section-tail" id="current-roster" aria-labelledby="current-title">
+      <h2 class="section-title" id="current-title">Current roster</h2>
+      <div class="disclosure-list section-list">
+        <details class="disclosure artist-entry" id="trill-xoe">
+          <summary class="disclosure-summary">
+            <span class="disclosure-title">Trill XOE</span>
+            <span class="disclosure-meta">Nigeria · Alté, Afrobeats, Rap</span>
+            <span class="disclosure-icon" aria-hidden="true"></span>
+          </summary>
+          <div class="artist-content">
+            <img src="img/trill-xoe-portrait.jpg" alt="Trill XOE" loading="lazy" width="360" height="360">
+            <div>
+              <p>Nigerian producer Trill XOE works across Alté, Afrobeats and rap. His credits include “Declan Rice,” the song used in Arsenal’s announcement of the player, and his own project <em>Damage Control 2</em>.</p>
+              <div class="link-list">
+                <a class="text-link" href="https://open.spotify.com/playlist/0jKPZzNN099ktJsGsFvyQk" target="_blank" rel="noopener noreferrer">Spotify</a>
+                <a class="text-link" href="https://www.instagram.com/trillxoe_/" target="_blank" rel="noopener noreferrer">Instagram</a>
+                <a class="text-link" href="https://x.com/TrillXoe" target="_blank" rel="noopener noreferrer">X</a>
+              </div>
+            </div>
+          </div>
+        </details>
+        <details class="disclosure artist-entry" id="ej-fya">
+          <summary class="disclosure-summary">
+            <span class="disclosure-title">EJ Fya</span>
+            <span class="disclosure-meta">Nigeria · Afrobeats, Afroswing, Alté</span>
+            <span class="disclosure-icon" aria-hidden="true"></span>
+          </summary>
+          <div class="artist-content">
+            <img src="img/ej-fya-portrait.jpg" alt="EJ Fya" loading="lazy" width="360" height="360">
+            <div>
+              <p>EJ Fya is a Nigerian producer working across Afrobeats, Afroswing and Alté. He produced “RAPID FYAH” for Original Koffee and Skillibeng.</p>
+              <div class="link-list">
+                <a class="text-link" href="https://lnk.to/RAPIDFYAH" target="_blank" rel="noopener noreferrer">Stream RAPID FYAH</a>
+                <a class="text-link" href="https://www.instagram.com/ej_fya/" target="_blank" rel="noopener noreferrer">Instagram</a>
+                <a class="text-link" href="https://www.youtube.com/channel/UCKCBk2sBn6mdGazExD8QZfQ/about" target="_blank" rel="noopener noreferrer">YouTube</a>
+              </div>
+            </div>
+          </div>
+        </details>
+      </div>
+    </section>
+    <section class="section section-rule" id="alumni" aria-labelledby="alumni-title">
+      <div class="section-heading">
+        <h2 class="section-title" id="alumni-title">Alumni</h2>
+      </div>
+      <div class="alumni-grid">
+        <article class="alumni-card">
+          <img src="img/rydm.jpg" alt="Rydm" loading="lazy" width="360" height="360">
+          <div>
+            <h3>Rydm</h3>
+            <p>Nigeria · Afrobeats, Rap, R&amp;B</p>
+            <div class="link-list">
+              <a class="text-link" href="https://open.spotify.com/artist/7LESUCcviSNkwCjlFqvhoQ?trackId=40ezsDqIIScN5MTYOz5Enj" target="_blank" rel="noopener noreferrer">Spotify</a>
+              <a class="text-link" href="https://www.instagram.com/rydmjay" target="_blank" rel="noopener noreferrer">Instagram</a>
+              <a class="text-link" href="https://x.com/feeltherydm" target="_blank" rel="noopener noreferrer">X</a>
+            </div>
+          </div>
+        </article>
+        <article class="alumni-card">
+          <img src="img/nikita.png" alt="Nikita" loading="lazy" width="360" height="360">
+          <div>
+            <h3>Nikita</h3>
+            <p>Kenya · R&amp;B, Afrobeats, Soul</p>
+            <div class="link-list">
+              <a class="text-link" href="https://open.spotify.com/artist/1yQKzWOHXJQSEnOXrHDl4X" target="_blank" rel="noopener noreferrer">Spotify</a>
+              <a class="text-link" href="https://www.instagram.com/nikita_kering/" target="_blank" rel="noopener noreferrer">Instagram</a>
+              <a class="text-link" href="https://x.com/Nikita_Kering" target="_blank" rel="noopener noreferrer">X</a>
+            </div>
+          </div>
+        </article>
+        <article class="alumni-card">
+          <img src="img/Saezn.png" alt="Saezn" loading="lazy" width="360" height="360">
+          <div>
+            <h3>Saezn</h3>
+            <p>Nigeria · R&amp;B, Soul, Afrobeats</p>
+          </div>
+        </article>
+      </div>
+    </section>
   </main>
 
-  <footer class="border-t border-neutral-200 py-10 text-center text-sm text-neutral-500">
-    © 2025 Alafia
+  <footer class="site-footer">
+    <div class="frame">
+      <div class="footer-main">
+        <div>
+          <a class="brand footer-brand" href="index.html" aria-label="Alafia home">
+            <img src="img/alafia-x-mark-white.svg" alt="" width="32" height="32" loading="lazy">
+            <span>alafia</span>
+          </a>
+          <p>Building lasting careers for African artists, songwriters and producers.</p>
+        </div>
+        <nav aria-label="Footer navigation">
+          <ul class="footer-links">
+            <li><a href="roster.html">Artists</a></li>
+            <li><a href="projects.html">Music</a></li>
+            <li><a href="events.html">Live</a></li>
+            <li><a href="services.html">About</a></li>
+          </ul>
+        </nav>
+      </div>
+      <p class="footer-meta">© 2026 Alafia</p>
+    </div>
   </footer>
-
-  <script src="js/main.js?v=20260714-10"></script>
 </body>
 </html>

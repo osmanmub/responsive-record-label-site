@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -12,28 +12,31 @@
   <meta property="og:description" content="Your Fave explores spiritual themes in Black Sherif's music and how it inspires him.">
   <meta property="og:image" content="img/rydm.jpg">
   <meta name="twitter:card" content="summary_large_image">
-  <script>
-    tailwind.config = { theme: { extend: { fontFamily: { sans: ['Inter','system-ui','sans-serif'] } } } };
-  </script>
   <script src="https://cdn.tailwindcss.com?plugins=typography"></script>
   <script defer src="https://unpkg.com/feather-icons"></script>
+  <link rel="stylesheet" href="css/site.css?v=20261203-5">
+  <script defer src="js/main.js?v=20261203"></script>
 </head>
-<body class="pt-16 bg-white text-neutral-900 antialiased">
-  <header class="fixed top-0 left-0 z-50 w-full bg-white/90 backdrop-blur border-b border-neutral-200">
-    <div class="flex items-center h-16 px-6 lg:px-8">
-      <a href="index.html" class="mr-auto text-base font-semibold tracking-tight lowercase">Alafia</a>
-      <button id="navToggle" class="sm:hidden" aria-label="toggle menu"><i data-feather="menu"></i></button>
-      <ul id="menu" class="hidden absolute top-full inset-x-0 z-40 flex-col gap-4 p-6 text-base font-medium bg-white border-b border-neutral-200 sm:static sm:flex sm:flex-row sm:gap-8 sm:p-0 sm:border-0 sm:bg-transparent sm:text-sm">
-        <li><a href="roster.html"    class="hover:underline">Roster</a></li>
-        <li><a href="alumni.html" class="hover:underline">Alumni</a></li>
-        <li><a href="services.html" class="hover:underline">Services</a></li>
-        <li><a href="playlists.html" class="hover:underline">Playlists</a></li>
-        <li><a href="projects.html"    class="hover:underline">Projects</a></li>
-        <li><a href="blog.html"      class="hover:underline">Blog</a></li>
-      </ul>
+<body class="site-page legacy-page">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="frame site-header-inner">
+      <a class="brand" href="index.html" aria-label="Alafia home">
+        <img src="img/alafia-x-mark-black.svg" alt="" width="27" height="27">
+        <span>alafia</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" hidden>Menu</button>
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="roster.html">Artists</a></li>
+          <li><a href="projects.html">Music</a></li>
+          <li><a href="events.html">Live</a></li>
+          <li><a href="services.html" aria-current="true">About</a></li>
+        </ul>
+      </nav>
     </div>
   </header>
-  <main class="prose lg:prose-lg mx-auto px-6 lg:px-8 pt-24 pb-32">
+  <main id="main" class="prose lg:prose-lg mx-auto px-6 lg:px-8 pt-24 pb-32">
     <h1>Gospel Artists With A Popstar Calling</h1>
     <p class="text-sm text-neutral-600">20 June 2025 · 6 min read</p>
 <p>One of my favourite things happening right now is the rise of young people making music who are deeply in touch with their spirituality.</p>
@@ -102,9 +105,27 @@ Yes, me I’m stacking my doe oh like Kilimanjaro</p>
             allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
   </div>
 </main>
-  <footer class="border-t border-neutral-200 py-10 text-center text-sm text-neutral-500">
-    © 2025 Alafia
+  <footer class="site-footer">
+    <div class="frame">
+      <div class="footer-main">
+        <div>
+          <a class="brand footer-brand" href="index.html" aria-label="Alafia home">
+            <img src="img/alafia-x-mark-white.svg" alt="" width="32" height="32" loading="lazy">
+            <span>alafia</span>
+          </a>
+          <p>Building lasting careers for African artists, songwriters and producers.</p>
+        </div>
+        <nav aria-label="Footer navigation">
+          <ul class="footer-links">
+            <li><a href="roster.html">Artists</a></li>
+            <li><a href="projects.html">Music</a></li>
+            <li><a href="events.html">Live</a></li>
+            <li><a href="services.html">About</a></li>
+          </ul>
+        </nav>
+      </div>
+      <p class="footer-meta">© 2026 Alafia</p>
+    </div>
   </footer>
-  <script src="js/main.js?v=20260714-10"></script>
 </body>
 </html>
