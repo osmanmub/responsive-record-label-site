@@ -304,7 +304,23 @@ body.site-page, body.standalone-page {
 .release-title { margin-top: .55rem; font-size: clamp(2.55rem, 5.5vw, 6rem); }
 .release-artist { margin: 1rem 0 .2rem; font-weight: 600; font-size: clamp(1rem, 1.8vw, 1.5rem); }
 .release-credit { margin: 0 0 1.35rem; color: var(--muted); }
-.release-credit a { color: inherit; text-underline-offset: .2em; }
+.release-credit a, .music-credit p a { color: inherit; text-underline-offset: .2em; }
+.music-credit {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: .35rem 1.5rem;
+  margin-top: clamp(1.4rem, 3vw, 2.5rem);
+  padding-block: clamp(1.1rem, 2vw, 1.6rem);
+  border-block: 1px solid var(--line);
+}
+.music-credit h3 {
+  margin: 0;
+  font-size: clamp(1.5rem, 3vw, 2.5rem);
+  font-weight: 600;
+}
+.music-credit p { margin: .25rem 0 0; color: var(--muted); }
 
 .live-feature {
   display: grid;
